@@ -188,6 +188,22 @@
             nav ul { flex-wrap: wrap; justify-content: center; }
             nav a { padding: 10px 12px; font-size: 0.88em; }
         }
+
+        .news-more summary {
+            display: inline-block;
+            cursor: pointer;
+            list-style: none;
+            margin: 4px 0 14px;
+            color: var(--accent);
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+        .news-more summary::-webkit-details-marker { display: none; }
+        .news-more summary::after { content: " \25BE"; }
+        .news-more[open] summary::after { content: " \25B4"; }
+        .news-more summary:hover { color: var(--highlight); }
+        .news-more .when-open, .news-more[open] .when-closed { display: none; }
+        .news-more[open] .when-open { display: inline; }
     </style>
 </head>
 <body>
@@ -279,6 +295,8 @@
         <div class="date">Oct 2026</div>
         <div>🥇 FLUX 3 launched at <a href="https://x.com/bfl_ai/status/2107379540297208056" target="_blank"><strong>#1 on Physics-IQ</strong></a>, Google DeepMind's benchmark for physical understanding in video models. I optimized FLUX 3 for this through post-training efforts, including best-of-8 selection with our <a href="https://arxiv.org/abs/2601.10553" target="_blank">WMReward</a> (<a href="https://github.com/felifri/flux3-physics-iq-prompts" target="_blank">details</a>).</div>
     </div>
+    <details class="news-more">
+        <summary><span class="when-closed">Show more</span><span class="when-open">Show less</span></summary>
     <div class="news-item">
         <div class="date">Sep 2026</div>
         <div>🤖 Released <a href="https://bfl.ai/blog/flux-3-action" target="_blank"><strong>FLUX 3 Action</strong></a>, our open-weight 7B world action model for robot control (<a href="https://huggingface.co/black-forest-labs/flux-3-action-base" target="_blank">weights</a>). I did the safety post-training.</div>
@@ -307,6 +325,7 @@
         <div class="date">2025</div>
         <div>Wrapped up a postdoc at <a href="https://ai.meta.com/research/" target="_blank"><strong>Meta FAIR</strong></a> in Montreal — working on RL post-training for generative models and V-JEPA as a physics reward model.</div>
     </div>
+    </details>
 </section>
 
 <section id="timeline">
