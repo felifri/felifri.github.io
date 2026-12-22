@@ -247,7 +247,7 @@
 <section id="about">
     <h2>About Me</h2>
     <p>
-        I'm a Researcher at <a href="https://bfl.ai/" target="_blank"><strong>Black Forest Labs</strong></a> 🌲, where I do <strong>fundamental research on generative multimodal models</strong>, including <strong>RL post-training</strong> and <strong>safety research</strong>.
+        I'm a Researcher at <a href="https://bfl.ai/" target="_blank"><strong>Black Forest Labs</strong></a> 🌲, where I do <strong>fundamental research on generative multimodal models</strong>, including <strong>RL post-training</strong> and <strong>safety research</strong>. Most recently, I contributed to the <a href="https://bfl.ai/blog/flux-3" target="_blank"><strong>FLUX 3</strong></a> and <a href="https://bfl.ai/blog/flux-3-1" target="_blank"><strong>FLUX 3.1</strong></a> releases, from API models to open weights.
     </p>
     <p>
         As these systems become more powerful and widely deployed, ensuring they behave responsibly and do not produce harmful or biased outputs is critical. My research addresses both the advancement and the responsible deployment of generative AI.
@@ -260,12 +260,36 @@
 <section id="news">
     <h2>News</h2>
     <div class="news-item">
-        <div class="date">May 2026</div>
-        <div>🌲 Joined <a href="https://bfl.ai/" target="_blank"><strong>Black Forest Labs</strong></a> as a Researcher, working on the fundamentals of generative multimodal models.</div>
+        <div class="date">Dec 2026</div>
+        <div>🚀 Released <strong>FLUX 3.1</strong>: <a href="https://bfl.ai/blog/flux-3-1" target="_blank">FLUX 3.1 Image</a> and <a href="https://bfl.ai/blog/flux-3-1-video" target="_blank">FLUX 3.1 Video</a>, both available via the BFL API. I contributed to RL post-training and safety.</div>
+    </div>
+    <div class="news-item">
+        <div class="date">Dec 2026</div>
+        <div>Four papers at <a href="#publications"><strong>NeurIPS 2026</strong></a>: <em>The Reward Was in Your Data All Along</em>, <em>Do Sparse Autoencoders Learn Meaningful Concept Hierarchies?</em>, <em>Evaluation Cards</em> (Spotlight), and <em>LAION-Tunes</em>.</div>
+    </div>
+    <div class="news-item">
+        <div class="date">Oct 2026</div>
+        <div>🔓 Released <a href="https://bfl.ai/blog/flux-3-image-klein" target="_blank"><strong>FLUX 3 Image Klein</strong></a>, our 5.6B open-weight image generation and editing model (<a href="https://huggingface.co/black-forest-labs/flux-3-image-klein" target="_blank">weights</a>).</div>
+    </div>
+    <div class="news-item">
+        <div class="date">Oct 2026</div>
+        <div>🥇 FLUX 3 reached <a href="https://x.com/bfl_ai/status/2107379540297208056" target="_blank"><strong>#1 on Physics-IQ</strong></a>, Google DeepMind's benchmark for physical understanding in video models. I optimized FLUX 3 for this through post-training efforts, including best-of-8 selection with our <a href="https://arxiv.org/abs/2601.10553" target="_blank">WMReward</a> (<a href="https://github.com/felifri/flux3-physics-iq-prompts" target="_blank">details</a>).</div>
+    </div>
+    <div class="news-item">
+        <div class="date">Sep 2026</div>
+        <div>🤖 Released <a href="https://bfl.ai/blog/flux-3-action" target="_blank"><strong>FLUX 3 Action</strong></a>, our open-weight 7B world action model for robot control (<a href="https://huggingface.co/black-forest-labs/flux-3-action-base" target="_blank">weights</a>).</div>
+    </div>
+    <div class="news-item">
+        <div class="date">Jul 2026</div>
+        <div>🚀 Announced <a href="https://bfl.ai/blog/flux-3" target="_blank"><strong>FLUX 3</strong></a>, our multimodal foundation model for video, image, and audio, with <a href="https://bfl.ai/blog/flux-3-video" target="_blank">FLUX 3 Video</a> on the BFL API since August. I contributed to RL post-training and safety.</div>
     </div>
     <div class="news-item">
         <div class="date">June 2026</div>
-        <div>Presenting our work on <em>Inference-time Physics Alignment of Video Generative Models with Latent World Models</em> at <a href="#publications"><strong>CVPR 2026</strong></a> (Spotlight) in Denver.</div>
+        <div>Presented our work on <em>Inference-time Physics Alignment of Video Generative Models with Latent World Models</em> at <a href="#publications"><strong>CVPR 2026</strong></a> (Spotlight) in Denver.</div>
+    </div>
+    <div class="news-item">
+        <div class="date">May 2026</div>
+        <div>🌲 Joined <a href="https://bfl.ai/" target="_blank"><strong>Black Forest Labs</strong></a> as a Researcher, working on the fundamentals of generative multimodal models.</div>
     </div>
     <div class="news-item">
         <div class="date">2025</div>
@@ -389,6 +413,45 @@
     <p style="margin-bottom: 20px; color: var(--text-light);">For a full list, see my <a href="https://scholar.google.com/citations?user=RfM9ud0AAAAJ" target="_blank">Google Scholar</a> profile.</p>
 
     <div class="pub">
+        <div class="pub-title">The Reward Was in Your Data All Along: Correcting Flow Matching with Discriminator-Guided RL</div>
+        <div class="pub-authors">N Beltran-Velez, <strong>F Friedrich*</strong>, X Zhang*, R Askari-Hemmat, X Han, A Romero-Soriano, M Drozdzal</div>
+        <div class="pub-venue">NeurIPS 2026</div>
+        <div class="pub-links">
+            <a href="https://arxiv.org/abs/2606.19162" target="_blank"><img src="https://cdn.simpleicons.org/arxiv/B31B1B" alt="arXiv" style="height: 1em; vertical-align: middle; margin-right: 4px;">arXiv</a>
+            <a href="https://openreview.net/forum?id=ZEUZR2yKyB" target="_blank">NeurIPS</a>
+        </div>
+    </div>
+
+    <div class="pub">
+        <div class="pub-title">Do Sparse Autoencoders Learn Meaningful Concept Hierarchies?</div>
+        <div class="pub-authors">N Grandien, D Steinmann, <strong>F Friedrich</strong>, K Kersting</div>
+        <div class="pub-venue">NeurIPS 2026</div>
+        <div class="pub-links">
+            <a href="https://arxiv.org/abs/2606.22994" target="_blank"><img src="https://cdn.simpleicons.org/arxiv/B31B1B" alt="arXiv" style="height: 1em; vertical-align: middle; margin-right: 4px;">arXiv</a>
+            <a href="https://openreview.net/forum?id=ShTEtBuHeA" target="_blank">NeurIPS</a>
+        </div>
+    </div>
+
+    <div class="pub">
+        <div class="pub-title">Evaluation Cards: An Interpretive Layer for AI Evaluation Reporting</div>
+        <div class="pub-authors">A Ghosh, A Reuel, J Chim, WM Kennedy, S Yadav, ..., <strong>F Friedrich</strong>, ...</div>
+        <div class="pub-venue">NeurIPS 2026 Evaluations and Datasets Track (Spotlight)</div>
+        <div class="pub-links">
+            <a href="https://arxiv.org/abs/2606.09809" target="_blank"><img src="https://cdn.simpleicons.org/arxiv/B31B1B" alt="arXiv" style="height: 1em; vertical-align: middle; margin-right: 4px;">arXiv</a>
+            <a href="https://openreview.net/forum?id=jGvGY7wh7Q" target="_blank">NeurIPS</a>
+        </div>
+    </div>
+
+    <div class="pub">
+        <div class="pub-title">LAION-Tunes: An Open 1.4M-Track Dataset and Perceptual Benchmark for AI-Generated Music</div>
+        <div class="pub-authors">R Kaczmarczyk, T Ahmed, <strong>F Friedrich</strong>, AC Erickson, O Sharoni, D Herremans, C Schuhmann</div>
+        <div class="pub-venue">NeurIPS 2026 Evaluations and Datasets Track</div>
+        <div class="pub-links">
+            <a href="https://openreview.net/forum?id=uq5nVvf2sX" target="_blank">NeurIPS</a>
+        </div>
+    </div>
+
+    <div class="pub">
         <div class="pub-title">Inference-time Physics Alignment of Video Generative Models with Latent World Models</div>
         <div class="pub-authors">J Yuan, X Zhang*, <strong>F Friedrich*</strong>, N Beltran-Velez*, M Hall, R Askari-Hemmat, ...</div>
         <div class="pub-venue">CVPR 2026 (Spotlight)</div>
@@ -403,7 +466,7 @@
         <div class="pub-authors">R H&auml;rle*, <strong>F Friedrich*</strong>, M Brack, S W&auml;ldchen, B Deiseroth, P Schramowski, ...</div>
         <div class="pub-venue">NeurIPS 2025 (Spotlight)</div>
         <div class="pub-links">
-            <a href="https://arxiv.org/abs/2501.04573" target="_blank"><img src="https://cdn.simpleicons.org/arxiv/B31B1B" alt="arXiv" style="height: 1em; vertical-align: middle; margin-right: 4px;">arXiv</a>
+            <a href="https://arxiv.org/abs/2506.19382" target="_blank"><img src="https://cdn.simpleicons.org/arxiv/B31B1B" alt="arXiv" style="height: 1em; vertical-align: middle; margin-right: 4px;">arXiv</a>
             <a href="https://openreview.net/forum?id=REHjkmWdQL" target="_blank">NeurIPS</a>
             <a href="https://github.com/ml-research/measuring-and-guiding-monosemanticity" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" alt="GitHub" style="height: 1em; vertical-align: middle; margin-right: 4px;">Code</a>
         </div>
